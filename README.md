@@ -90,7 +90,7 @@
 ## 📚 Currently Learning
 
 - React & modern front-end development
-- JavaScript and Java
+- JavaScript and TypeScript
 - Backend development
 - Databases and API integration
 - Software architecture
